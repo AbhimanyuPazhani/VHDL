@@ -1,0 +1,16 @@
+# ModelSim
+work/
+transcript
+*.wlf
+vsim_stacktrace.vstf
+*.cf
+
+# Quartus
+db/
+incremental_db/
+output_files/
+*.qws
+
+# OS
+.DS_Store
+Thumbs.db

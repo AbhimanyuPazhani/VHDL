@@ -1,4 +1,4 @@
-//DAY 3 TASK.
+--DAY 3 TASK.
 
 Library IEEE;
     use IEEE.std_logic_1164.all;
