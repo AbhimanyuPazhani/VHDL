@@ -1,5 +1,5 @@
 
-//Day 2 task. 
+--Day 2 task. 
 
 Library IEEE;
     use IEEE.std_logic_1164.all;
